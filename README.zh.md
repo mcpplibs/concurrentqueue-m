@@ -1,3 +1,5 @@
+> **本仓库已迁移。**它现在在 [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/concurrentqueue) 中作为 `concurrentqueue` feature 统一维护（`import mcpplibs.mwrap.concurrentqueue;`）。本仓库和已发布的包保持原样，不再发布新版本。
+
 # concurrentqueue
 
 > 通过 C++23 模块使用 moodycamel::ConcurrentQueue（无锁的多生产者多消费者队列）。
