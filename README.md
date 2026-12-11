@@ -1,3 +1,5 @@
+> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/concurrentqueue) as the `concurrentqueue` feature (`import mcpplibs.mwrap.concurrentqueue;`). This repository and its published packages stay as they are and get no new releases.
+
 # concurrentqueue
 
 > moodycamel::ConcurrentQueue, the lock-free multi-producer multi-consumer queue, through C++23 modules.
